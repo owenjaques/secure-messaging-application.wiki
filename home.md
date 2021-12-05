@@ -1,2 +1,2 @@
-[Initial Setup](setup)  
+[User Signup](User-Signup)  
 [Messaging](Sending-Receiving-Messages)
