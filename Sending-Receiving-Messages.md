@@ -19,6 +19,6 @@ Sending and encrypting messages from the client follows the flow below.
 ### Receiving and decrypting messages (Bob)
 Receiving and decrypting messages follows a flow very similar to the complete reverse of the previous section. A flow diagram is found below. 
 
-![360diagrams-Receiving_-_Client.drawio.svg](uploads/08f7f56d1bfcde7728355785f7756049/360diagrams-Receiving_-_Client.drawio.svg)
+![360diagrams-Receiving_-_Client.drawio_1_.svg](uploads/f90b5f34c4612b17a2939a858643eb21/360diagrams-Receiving_-_Client.drawio_1_.svg)
 
 [1] Retrieved from: https://signal.org/docs/specifications/x3dh/
